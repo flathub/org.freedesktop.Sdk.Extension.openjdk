@@ -147,9 +147,9 @@ modules:
       - ln -sr $FLATPAK_DEST/gradle/bin/gradle $FLATPAK_DEST/bin
     sources:
       - type: file
-        url: https://services.gradle.org/distributions/gradle-9.9.3-bin.zip
+        url: https://services.gradle.org/distributions/gradle-9.9.4-bin.zip
         dest-filename: gradle-bin.zip
-        sha512: c6b30dab90ab7238537649259b11bbf821d9aa65015f90b7a1771c477764f7073ead0d2db767ba43bfdebef21ec3610ec5c0b31d3cb4ccacf419b478ae340412
+        sha512: 38c4d4617ec20dfbab65d6f888b02baec0b19ea5e89ae42bc01030caebf0d0126a78b4b031411f9694f57cdca1fb0415a4460f88e5bbcc84e5a16cf9f2e8610d
         x-checker-data:
           type: anitya
           project-id: 6088
